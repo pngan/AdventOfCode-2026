@@ -6,7 +6,7 @@ public class Day0
     public const string Day = "01";
     public static object Input()
     {
-        var input = File.ReadLines($"input/2025_{Day}_input.txt");
+        var input = File.ReadLines($"input/2026_{Day}_input.txt");
 
         return input;
     }

@@ -53,7 +53,7 @@ public static class Timing
                         // Parse day number (allow leading zeros)
                         if (!int.TryParse(key, out int dayNum))
                             continue;
-                        var url = $"https://adventofcode.com/2025/day/{dayNum}";
+                        var url = $"https://adventofcode.com/2026/day/{dayNum}";
                         var html = http.GetStringAsync(url).GetAwaiter().GetResult();
                         // Try to extract <title>...</title>
                         var m = System.Text.RegularExpressions.Regex.Match(html, "<title>(.*?)</title>", System.Text.RegularExpressions.RegexOptions.IgnoreCase | System.Text.RegularExpressions.RegexOptions.Singleline);
@@ -241,7 +241,7 @@ public static class Timing
                     display = display.Replace("|", "\\|").Replace("]", "\\]");
                     if (int.TryParse(e.Day, out int dayNum))
                     {
-                        var url = $"https://adventofcode.com/2025/day/{dayNum}";
+                        var url = $"https://adventofcode.com/2026/day/{dayNum}";
                         display = $"[{display}]({url})";
                     }
                 }

@@ -7,7 +7,7 @@
 		[Parameter(Mandatory = $true, HelpMessage = 'Password to protect input file')]
         [string]$Password,
 		
-        [ValidateRange(2015, 2025)]
+        [ValidateRange(2015, 2026)]
         [Parameter(Mandatory=$true)]
         [int]$Year,
 

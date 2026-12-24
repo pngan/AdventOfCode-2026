@@ -2,7 +2,7 @@
 
 using AdventureOfCode.Utilities.Image;
 
-namespace AdventOfCode_2025.utilities.image;
+namespace AdventOfCode_2026.utilities.image;
 
 internal class ImageWriter
 {

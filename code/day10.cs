@@ -1,9 +1,9 @@
 ﻿using System.Collections.Immutable;
 using MoreLinq;
 
-public class Day0
+public class Day10
 {
-    public const string Day = "01";
+    public const string Day = "10";
     public static object Input()
     {
         var input = File.ReadLines($"input/2026_{Day}_input.txt");

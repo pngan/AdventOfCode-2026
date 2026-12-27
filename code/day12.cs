@@ -1,9 +1,8 @@
-﻿using System.Collections.Immutable;
-using MoreLinq;
+﻿namespace AdventOfCode_2026.code;
 
-public class Day0
+public class Day12
 {
-    public const string Day = "01";
+    public const string Day = "12";
     public static object Input()
     {
         var input = File.ReadLines($"input/2026_{Day}_input.txt");

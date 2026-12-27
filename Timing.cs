@@ -9,14 +9,15 @@ public static class Timing
     {
         input.DynamicInvoke();
         var sw = System.Diagnostics.Stopwatch.StartNew();
-        solve1();
+        var r1 = solve1();
         sw.Stop();
-        Console.WriteLine($"Day {day} - Part 1: {sw.ElapsedMilliseconds,6} ms");
+        Console.WriteLine($"Day {day}");
+        Console.WriteLine($"Part 1 Ans: {sw.ElapsedMilliseconds,6} ms - {r1}");
         var p1 = sw.ElapsedMilliseconds;
         sw.Restart();
-        solve2();
+        var r2 = solve2();
         sw.Stop();
-        Console.WriteLine($"Day {day} - Part 2: {sw.ElapsedMilliseconds,6} ms");
+        Console.WriteLine($"Part 2 Ans: {sw.ElapsedMilliseconds,6} ms - {r2}");
         var p2 = sw.ElapsedMilliseconds;
         _entries.Add(new Entry(day, p1, p2));
     }

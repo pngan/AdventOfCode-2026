@@ -19,10 +19,12 @@ An example to get the input files for Year 2026 and Day 1 is:
 
 | Day | Name | Type | Part 1 (ms) | Part 2 (ms) |
 |---:|---|---|---:|---:|
-| [01](code/day01.cs) | [Dusty Shed](https://adventofcode.com/2026/day/1) | Sorting/Search | 11 | 1 |
-| [02](code/day02.cs) | [Fulminating Farmland](https://adventofcode.com/2026/day/2) | Sorting/Search | 0 | 1 |
+| [01](code/day01.cs) | [Dusty Shed](https://adventofcode.com/2026/day/1) | Sorting/Search | 9 | 1 |
+| [02](code/day02.cs) | [Fulminating Farmland](https://adventofcode.com/2026/day/2) | Sorting/Search | 0 | 0 |
+| [03](code/day03.cs) | [Foggy Forest](https://adventofcode.com/2026/day/3) | Grid/Map | 8 | 67 |
 
 <!-- TIMINGS END -->
+
 
 
 

@@ -3,9 +3,9 @@ using AdventOfCode_2026.code;
 
 Console.WriteLine();
 Console.Write($"Day ");
-Console.WriteLine($"{Day04.Day}");
-Console.WriteLine($"{Day04.Solve1(),20}");
-Console.WriteLine($"{Day04.Solve2(),20}");
+Console.WriteLine($"{Day06.Day}");
+Console.WriteLine($"{Day06.Solve1(),20}");
+Console.WriteLine($"{Day06.Solve2(),20}");
 Console.WriteLine();
 Console.WriteLine();
 

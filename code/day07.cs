@@ -175,11 +175,11 @@ public class Day07
     {
         var (A, bx, by, resultIdx) = Input("X");
         // The system is underdetermined (rank-deficient), so LU gives NaN.
-        // SVD gives the minimum-norm solution; X is uniquely determined by the
-        // equations, so its value is the same in every solution.
-        var svd = DenseMatrix.OfMatrix(A).Svd();
-        Vector<double> xx = svd.Solve(bx);
-        Vector<double> xy = svd.Solve(by);
+        // The pseudo-inverse gives the minimum-norm solution x = A⁺b; X is uniquely
+        // determined by the equations, so its value is the same in every solution.
+        var pinv = DenseMatrix.OfMatrix(A).PseudoInverse();
+        Vector<double> xx = pinv * bx;
+        Vector<double> xy = pinv * by;
 
         return $"{Math.Round(xx[resultIdx])},{Math.Round(xy[resultIdx])}";
     }
